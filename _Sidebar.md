@@ -5,6 +5,6 @@
 4. [FAQ][faq]
 
 [principal]: https://github.com/uvejota/homeassistant-edata/wiki/principal
-[instalacion]: https://github.com/uvejota/homeassistant-edata/wiki/instalacion
+[instalacion]: https://github.com/uvejota/homeassistant-edata/wiki/instalación
 [uso]: https://github.com/uvejota/homeassistant-edata/wiki/uso
 [faq]: https://github.com/uvejota/homeassistant-edata/wiki/faq

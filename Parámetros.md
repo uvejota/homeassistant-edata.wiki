@@ -11,18 +11,20 @@ Los estadísticos recopilados por esta integración se almacenan, de momento, co
 | `yesterday_p1_kWh` | `float` | `kWh` | Consumo en P1 registrado durante el día de ayer |
 | `yesterday_p2_kWh` | `float` | `kWh` | Consumo en P2 registrado durante el día de ayer |
 | `yesterday_p3_kWh` | `float` | `kWh` | Consumo en P3 registrado durante el día de ayer |
-| `month_kWh` | `float` | `kWh` | Consumo total registrado durante el mes en curso |
+| `month_kWh` | `float` | `kWh` | Consumo total registrado durante el mes en curso (natural) |
 | `month_days` | `float` | `d` | Días computados en el mes en curso |
 | `month_daily_kWh` | `float` | `kWh` | Consumo medio diario registrado durante el mes en curso |
 | `month_p1_kWh` | `float` | `kWh` | Consumo en P1 registrado durante el mes en curso |
 | `month_p2_kWh` | `float` | `kWh` | Consumo en P2 registrado durante el mes en curso |
 | `month_p3_kWh` | `float` | `kWh` | Consumo en P3 registrado durante el mes en curso |
-| `last_month_kWh` | `float` | `kWh` | Consumo total registrado durante el mes pasado |
-| `last_month_days_kWh` | `float` | `d` | Días computados en el mes pasado |
+| `month_pvpc_€` | `float` | `€` | Simulación de factura acumulada (PVPC 2.0TD) del mes en curso |
+| `last_month_kWh` | `float` | `kWh` | Consumo total registrado durante el mes pasado (natural) |
+| `last_month_days` | `float` | `d` | Días computados en el mes pasado |
 | `last_month_daily_kWh` | `float` | `kWh` | Consumo diario registrado durante el mes pasado |
 | `last_month_p1_kWh` | `float` | `kWh` | Consumo en P1 registrado durante el mes pasado |
 | `last_month_p2_kWh` | `float` | `kWh` | Consumo en P2 registrado durante el mes pasado |
 | `last_month_p3_kWh` | `float` | `kWh` | Consumo en P3 registrado durante el mes pasado |
+| `last_month_pvpc_€` | `float` | `€` | Simulación de factura acumulada (PVPC 2.0TD) del mes pasado |
 | `max_power_kW` | `float` | `kW` | Máxima potencia registrada en los últimos 12 meses |
 | `max_power_date` | `date` | `%Y-%m-%d %H:%S` | Fecha correspondiente a la máxima potencia registrada en los últimos 12 meses |
 | `max_power_mean_kW` | `float` | `kW` | Media de las potencias máximas registradas en los últimos 12 meses |

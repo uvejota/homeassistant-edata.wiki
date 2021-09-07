@@ -16,6 +16,8 @@ sensor:
     username: !secret my_datadis_username 
     password: !secret my_datadis_password 
     cups: !secret my_cups
+    #experimental: false # opcional, puede ser true/false y permite probar funciones experimentales
+    #debug: false # opcional, puede ser true/false y permite "desbloquear" mensajes de log de tipo info y superior
 ```
 5. Recargar el componente (servicio `edata.reload`) y esperar unos minutos, le aparecerá un nuevo sensor llamado `sensor.edata_xxxx` donde `xxxx` dependerá de los últimos cuatro caracteres de su CUPS.
 

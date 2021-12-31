@@ -48,3 +48,21 @@ title: Informe
 ```
 
 </details>
+
+### Definición de nuevos sensores a partir de los atributos
+También puedes extraer uno de los atributos como un sensor aparte siguiendo el siguiente ejemplo (por [@thekimera](https://github.com/thekimera)):
+
+<details>
+<summary>He leído las instrucciones en negrita y no voy a ignorarlas vilmente</summary>
+
+``` yaml
+sensor:
+  - platform: template
+    sensors:
+      last_month_consumption:
+        friendly_name: "Consumo mes anterior"
+        value_template: >-
+           {{ state_attr('sensor.edata_xxxx', 'last_month_kWh') | float }}
+        unit_of_measurement: kWh
+```
+</details>

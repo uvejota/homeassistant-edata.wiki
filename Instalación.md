@@ -10,7 +10,7 @@ Una vez satisfecho lo anterior, los pasos a seguir para la instalación son:
 2. Añadir este repositorio (https://github.com/uvejota/homeassistant-edata) a los repositorios personalizados de HACS,
 3. Instalar la integración mediante HACS, y
 4. Configurarla mediante:
-   * (rama `dev`) la UI de Home Assistant (buscar "edata" en `Configuración > Dispositivos y servicios > Añadir integración`).
+   * (versión >= `2022.01.0`) la UI de Home Assistant (buscar "edata" en `Configuración > Dispositivos y servicios > Añadir integración`).
    * (versión <= `2021.12.2`) `configuration.yaml`:
 ``` yaml
 sensor:

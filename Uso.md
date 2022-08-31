@@ -114,7 +114,7 @@ all_series_config:
   type: column
   unit: kWh
   yaxis_id: eje
-  extend_to_end: false
+  extend_to: end
   show:
     legend_value: false
 series:
@@ -195,7 +195,7 @@ series:
   - entity: sensor.edata_XXXX
     name: Potencia máxima
     type: column
-    extend_to_end: false
+    extend_to: end
     unit: kW
     show:
       extremas: true
